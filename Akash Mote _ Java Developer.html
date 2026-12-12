@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Akash Mote | Java Developer</title>
+<meta name="claude:search" content="Personal portfolio of Akash Mote, a Java backend developer from Mumbai with 2+ years in insurance software. Shows skills, work experience at Fyntune Solution, projects, education and contact details. Styled like an API response, in light and dark themes. Also known as a Spring Boot developer resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#eef2f8;--surface:#fff;--ink:#14213d;--muted:#55627d;--line:#d5dcea;--accent:#2f5bea;--accent-ink:#fff;--hl:#f2a93b;--code-bg:#14213d;--code-ink:#dfe7fb;--k:#8fb0ff;--s:#7fe0b5;--n:#f6c36a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--ink:#eaf0ff;--muted:#9aa8c7;--line:#27314d;--accent:#7b9cff;--accent-ink:#0e1424;--code-bg:#0a0f1d}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--ink:#eaf0ff;--muted:#9aa8c7;--line:#27314d;--accent:#7b9cff;--accent-ink:#0e1424;--code-bg:#0a0f1d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--hl);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1080px,92%);margin-inline:auto}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font:800 1.15rem "Bricolage Grotesque",system-ui,sans-serif;text-decoration:none}
+nav{display:flex;gap:6px 20px;flex-wrap:wrap;font-size:.92rem;color:var(--muted)}nav a{text-decoration:none}nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:72px 0 64px}
+h1{font-size:clamp(2.8rem,7vw,5.2rem);font-weight:800;letter-spacing:-.035em}
+.role{font:500 1.15rem "Bricolage Grotesque",sans-serif;color:var(--accent);margin:14px 0 18px}
+.lead{color:var(--muted);max-width:52ch;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink)}
+.btn.p{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.code{background:var(--code-bg);color:var(--code-ink);border-radius:14px;padding:22px 24px;font:400 .86rem/1.75 "IBM Plex Mono",ui-monospace,Menlo,monospace;overflow-x:auto;box-shadow:8px 8px 0 var(--hl)}
+.code .bar{color:#8d9bbd;margin-bottom:10px;display:block}.code .bar b{color:var(--s);font-weight:500}
+.k{color:var(--k)}.s{color:var(--s)}.n{color:var(--n)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:10px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 30px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}
+.facts{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.facts li{display:flex;justify-content:space-between;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);font-size:.93rem}.facts li:last-child{border:0}.facts span{color:var(--muted)}.facts strong{text-align:right;font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.box h3{font-size:1.05rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:0;padding:0;list-style:none}
+.chips li{font-size:.84rem;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:30px}
+.job .when{color:var(--muted);font-size:.93rem}
+.job h3{font-size:1.4rem;margin-bottom:2px}.co{color:var(--accent);font-weight:600;margin:0 0 14px}
+ul.pts{margin:0;padding-left:1.2em}ul.pts li{margin-bottom:8px}
+.mods{margin-top:20px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.projects .wide{grid-column:1/-1}
+.tag{font-size:.78rem;font-weight:600;color:var(--accent)}
+.projects h3{font-size:1.2rem;margin:4px 0 10px}.projects p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.edu{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.edu p{margin:2px 0;color:var(--muted);font-size:.93rem}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contact a{display:block;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;overflow-wrap:anywhere}
+.contact a:hover{border-color:var(--accent)}.contact small{display:block;color:var(--muted)}.contact strong{font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.88rem}
+.fin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:820px){.hero,.about,.job{grid-template-columns:1fr;gap:28px}.skills,.contact,.projects,.edu{grid-template-columns:1fr}.hero{padding-top:44px}.code{box-shadow:5px 5px 0 var(--hl)}}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(40% 35% at 20% 20%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%),radial-gradient(35% 30% at 80% 70%,color-mix(in srgb,var(--hl) 22%,transparent),transparent 70%);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(5%,4%,0) scale(1.1)}}
+#bar{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--accent),var(--hl));transform-origin:0 50%;transform:scaleX(0);z-index:20}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+@keyframes shine{to{background-position:200% 0}}
+@keyframes ln{to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:0}}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hero h1{background:linear-gradient(90deg,var(--ink) 30%,var(--accent) 50%,var(--ink) 70%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:up .9s cubic-bezier(.2,.7,.2,1) both,shine 7s linear 1s infinite}
+.role{animation:up .9s .15s cubic-bezier(.2,.7,.2,1) both}.lead{animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both}.btns{animation:up .9s .45s cubic-bezier(.2,.7,.2,1) both}
+.code{animation:up .9s .3s cubic-bezier(.2,.7,.2,1) both}
+.code .ln{display:block;opacity:0;transform:translateX(-10px);animation:ln .45s forwards}
+.code::after{content:"$ _";display:block;color:var(--s);animation:blink 1s steps(2) infinite}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px -10px var(--accent)}
+.box,.contact a{transition:transform .25s,border-color .25s,box-shadow .25s}
+.box:hover,.contact a:hover{transform:translateY(-5px);border-color:var(--accent);box-shadow:0 16px 30px -16px var(--accent)}
+.chips li{transition:transform .2s,background .2s,color .2s}.chips li:hover{background:var(--accent);color:var(--accent-ink);transform:translateY(-2px)}
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;width:max-content;animation:mq 32s linear infinite}.marq:hover .track{animation-play-state:paused}
+.track span{font:700 1.35rem "Bricolage Grotesque",system-ui,sans-serif;white-space:nowrap;margin-right:36px;color:var(--muted)}.track span::after{content:"✦";margin-left:36px;color:var(--hl)}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv,.code .ln{opacity:1;transform:none}.hero h1{background:none;-webkit-text-fill-color:currentColor}}
+</style>
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+<header><div class="wrap nav"><a class="brand" href="#top">Akash Mote</a><nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Akash Mote</h1>
+<p class="role">Java Developer, insurance software</p>
+<p class="lead">I build and maintain backend services and REST APIs with Java and Spring Boot. For the past 2+ years I have worked on insurance modules such as lead management, GST calculation, dashboards and broker onboarding.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="mailto:akashmote9393@gmail.com">Email me</a></div>
+</div>
+<div class="code" role="img" aria-label="Summary of Akash Mote as a JSON API response"><span class="bar"><b>200 OK</b> GET /akash-mote</span>{<br>
+&nbsp;&nbsp;<span class="k">"role"</span>: <span class="s">"Java Developer"</span>,<br>
+&nbsp;&nbsp;<span class="k">"experience"</span>: <span class="s">"2+ years"</span>,<br>
+&nbsp;&nbsp;<span class="k">"domain"</span>: <span class="s">"Insurance"</span>,<br>
+&nbsp;&nbsp;<span class="k">"stack"</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="s">"Hibernate/JPA"</span>, <span class="s">"MySQL"</span>],<br>
+&nbsp;&nbsp;<span class="k">"auth"</span>: <span class="s">"JWT"</span>,<br>
+&nbsp;&nbsp;<span class="k">"realtime"</span>: <span class="s">"WebSocket"</span>,<br>
+&nbsp;&nbsp;<span class="k">"location"</span>: <span class="s">"Mumbai, India"</span>,<br>
+&nbsp;&nbsp;<span class="k">"openToWork"</span>: <span class="n">true</span><br>}</div>
+</div>
+
+<div class="marq" aria-hidden="true"><div class="track"><span>Java</span><span>Spring Boot</span><span>Hibernate/JPA</span><span>MySQL</span><span>REST APIs</span><span>JWT</span><span>WebSocket</span><span>Flyway</span><span>Thymeleaf</span><span>Multithreading</span></div></div>
+
+<section id="about"><div class="wrap about">
+<div><h2>About</h2><p class="sub" style="max-width:none">Java Developer with strong foundations in Core Java, Spring Framework, Hibernate/JPA and SQL. I implement business logic in a layered architecture (Controller, Service, Repository, DTO/Entity), handle exceptions and dynamic query needs, and work closely with my team to understand requirements, troubleshoot issues and ship changes.</p></div>
+<ul class="facts"><li><span>Current role</span><strong>Java Developer</strong></li><li><span>Company</span><strong>Fyntune Solution Pvt. Ltd.</strong></li><li><span>Domain</span><strong>Insurance</strong></li><li><span>Based in</span><strong>Mumbai, Maharashtra</strong></li><li><span>Languages</span><strong>English, Marathi, Hindi</strong></li></ul>
+</div></section>
+
+<section id="skills"><div class="wrap"><h2>Skills</h2><p class="sub">The tools I use day to day, and the concepts behind them.</p>
+<div class="skills">
+<div class="box"><h3>Languages</h3><ul class="chips"><li>Core Java</li><li>Advanced Java</li></ul></div>
+<div class="box"><h3>Backend</h3><ul class="chips"><li>Spring Boot</li><li>Spring Framework</li><li>Spring MVC</li><li>Hibernate/JPA</li><li>JDBC</li><li>REST APIs</li></ul></div>
+<div class="box"><h3>Database</h3><ul class="chips"><li>MySQL</li><li>SQL</li><li>Flyway</li></ul></div>
+<div class="box"><h3>Technologies</h3><ul class="chips"><li>JWT</li><li>WebSocket</li><li>JSON</li></ul></div>
+<div class="box"><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>Thymeleaf</li></ul></div>
+<div class="box"><h3>Concepts and tools</h3><ul class="chips"><li>OOP</li><li>Collections</li><li>Streams</li><li>Exception Handling</li><li>API Integration</li><li>Multithreading</li><li>Eclipse</li><li>Spring Tool Suite</li></ul></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap"><h2>Experience</h2><p class="sub">Insurance software, from broker onboarding to brokerage calculation.</p>
+<div class="job"><div class="when">2+ years<br>Insurance domain</div>
+<div><h3>Java Developer</h3><p class="co">Fyntune Solution Pvt. Ltd.</p>
+<ul class="pts"><li>Develop and maintain backend services and REST APIs using Java and Spring Boot.</li><li>Implement business logic in a layered architecture with Controller, Service, Repository and DTO/Entity patterns.</li><li>Build database-driven features using MySQL, SQL, JPA/Hibernate and JDBC.</li><li>Implement exception handling and dynamic query requirements for APIs.</li><li>Work with JWT-based authentication, WebSocket and Flyway.</li><li>Collaborate with the team to understand requirements, troubleshoot issues and deliver changes.</li></ul>
+<div class="mods"><strong>Modules I have worked on</strong><ul class="chips" style="margin-top:10px"><li>Communication</li><li>Lead and Lead Bulk Upload</li><li>GST Calculation</li><li>Dashboard KPI</li><li>Broker Master and Onboarding</li></ul></div></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">One professional platform and three personal projects.</p>
+<div class="projects">
+<article class="box wide"><span class="tag">Professional project</span><h3>Insurance Management and Brokerage Platform</h3><p>A web-based platform covering broker, customer, policy, claim, endorsement and payment information.</p><ul class="pts"><li>Contributed to broker onboarding and master-data management workflows.</li><li>Implemented lead management and bulk upload.</li><li>Built GST calculation and Dashboard KPI backend functionality.</li><li>Implemented Brokerage Calculation, Rule Configuration, Retention, Decline and Bulk Upload.</li><li>Built and improved APIs with request validation, database operations and structured responses.</li></ul></article>
+<article class="box"><span class="tag">Personal project, in progress</span><h3>Real-Time Drawing Game</h3><p>A multiplayer drawing game with room and player management, game events and real-time exchange of drawing data.</p><ul class="chips"><li>Spring Boot</li><li>WebSocket</li><li>Thymeleaf</li></ul></article>
+<article class="box"><span class="tag">Personal project</span><h3>Online Food Order System</h3><p>Food listing management with add, update, delete and search, backed by a MySQL database.</p><ul class="chips"><li>Java OOP</li><li>Collections</li><li>Interfaces</li><li>MySQL</li></ul></article>
+<article class="box"><span class="tag">Personal project</span><h3>Student Management System</h3><p>A learning project to store and manage student data.</p><ul class="chips"><li>Java</li><li>Spring MVC</li><li>MySQL</li></ul></article>
+</div></div></section>
+
+<section id="education"><div class="wrap"><h2>Education</h2><p class="sub">Degree, certification and earlier schooling.</p>
+<div class="edu">
+<div class="box"><h3>Bachelor's in Information Technology</h3><p>D.G. Ruparel College of Arts, Commerce &amp; Science, Matunga</p><p>2020 to 2023 · 64.60%</p></div>
+<div class="box"><h3>Java Developer Certification</h3><p>Squad Infotech, Vashi · Core Java and Advanced Java</p><p>07/2023 to 04/2024</p></div>
+<div class="box"><h3>HSC</h3><p>Jawaharlal Nehru Vidyalaya &amp; Junior College, Zare</p><p>2018 to 2020 · 60.60%</p></div>
+<div class="box"><h3>SSC</h3><p>Vibhutwadi High School, Vibhutwadi</p><p>2017 to 2018 · 72.60%</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact</h2><p class="sub">Open to Java and Spring Boot backend roles. Email is the quickest way to reach me.</p>
+<div class="contact">
+<a href="mailto:akashmote9393@gmail.com"><small>Email</small><strong>akashmote9393@gmail.com</strong></a>
+<a href="tel:+918655932034"><small>Phone</small><strong>8655932034</strong></a>
+<a href="https://www.linkedin.com/in/akash-mote-1006bb283/" target="_blank" rel="noopener noreferrer"><small>LinkedIn</small><strong>akash-mote-1006bb283</strong></a>
+</div></div></section>
+</main>
+<footer><div class="wrap fin"><span>© <span id="y"></span> Akash Mote</span><a href="#top">Back to top</a></div></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const root=document.documentElement;root.classList.add('js');
+const code=document.querySelector('.code'),bar=code.querySelector('.bar');
+const lines=code.innerHTML.replace(bar.outerHTML,'').split(/<br\s*\/?>/).filter(l=>l.trim());
+code.innerHTML=bar.outerHTML+lines.map((l,i)=>'<span class="ln" style="animation-delay:'+(0.7+i*0.18)+'s">'+l+'</span>').join('');
+const tr=document.querySelector('.track');tr.innerHTML+=tr.innerHTML;
+const pb=document.getElementById('bar');
+function prog(){const h=root.scrollHeight-innerHeight;pb.style.transform='scaleX('+(h>0?scrollY/h:0)+')'}
+addEventListener('scroll',prog,{passive:true});prog();
+const targets=document.querySelectorAll('section h2,section .sub,.box,.facts,.job,.contact a');
+targets.forEach(el=>{el.classList.add('rv');const sib=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=(sib%3)*90+'ms'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.classList.add('in');io.unobserve(el);setTimeout(()=>{el.classList.remove('rv','in');el.style.transitionDelay=''},1000)}}),{threshold:.12});
+targets.forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
